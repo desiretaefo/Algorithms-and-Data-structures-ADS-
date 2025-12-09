@@ -1,1 +1,5 @@
-hello, tendresse is beautiful
+In this case, we create an empty hash table (dictionary in Python, or a Map in JavaScript). This map will store the number as the key and its index as the value. Then we go through the array of integers, let's say num_map. For each number nums[i], calculate the complement needed to reach the target: complement=target−nums[i]
+
+Then check if this complement already exists as a key in num_map.
+
+If so, return the index of nums[i] and i, otherwise add the current number nums[i] and its index i to num_map.
